@@ -36,4 +36,4 @@ Let's take an example using the first question posted: **The Falling Ladder**. T
 
 **The extension starts at part (t).** The ladder is reset, the motor is removed and the ladder falls under gravity. Level 55 uses energy and forces to work out when the top leaves the wall. Level 60 uses torque and momentum to follow it until it hits the floor. Together they’re worth **27 optional bonus marks**, counted separately from the core.
 
-The 25–50 labels are loosely inspired by raw study scores and give a rough sense of how much background each group of questions assumes. You’re welcome to try any level that interests you. Levels 55 and 60 are fictional labels for the beyond-Spesh challenges.
+The 25–50 labels are loosely inspired by raw study scores and give a rough sense of how much background each group of questions assumes. You’re welcome to try any level that interests you. Levels 55 and 60 are fictional labels for the beyond-Spesh challenges. The levels are rough guides to question difficulty. They cannot measure your mathematical ability, determine which questions you’re capable of solving, or predict your VCE study score.
