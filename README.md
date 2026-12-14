@@ -19,11 +19,11 @@ I’m an engineering student who enjoys writing maths problems for students and 
 
 ## How the worksheets work
 
-Each worksheet starts with familiar maths and builds towards harder questions in the study design. The optional extensions revisit the same problem with tools you might encounter after Spesh.
+Each worksheet starts with familiar maths and builds towards harder questions within the study design. The optional extensions revisit the same problem with tools you might encounter after Spesh.
 
-Levels **25–50** are rough guides to the background each group of questions assumes. They cannot predict your study score or tell you which questions you can solve. Levels **55 and 60** are fictional labels for optional extensions beyond the course. Start wherever you’re curious.
+Levels **25–50** are rough guides to the background each group of questions assumes. They cannot predict your study score or tell you which questions you can solve. **By no means do these questions indicate one’s ability or educational attainment.** Levels **55 and 60** are fictional labels for optional extensions beyond the course. Start wherever you’re curious.
 
-These are independent practice resources. For official course information, see the [VCAA Specialist Mathematics study design](https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/specialist-mathematics/vce-specialist-mathematics).
+These are independent practice resources and have **NO affiliation** with the VCAA or any other educational authority or organisations. For official course information, see the [VCAA Specialist Mathematics study design](https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/specialist-mathematics/vce-specialist-mathematics).
 
 ## Feedback
 
